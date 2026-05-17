@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لعبة التحقيق البوليسية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1>🕵️‍♂️ لعبة التحقيق البوليسية</h1>
+            <p>حدثت سرقة في الشركة، اجمع الأدلة واكتشف المجرم!</p>
+        </header>
+
+        <!-- لوحة التحكم بالنقاط والأدلة -->
+        <div class="stats-board">
+            <div class="stat-box">النقاط: <span id="score">0</span></div>
+            <div class="stat-box">الأدلة المجمعة: <span id="clue-count">0</span></div>
+        </div>
+
+        <!-- الشاشة الديناميكية لعرض الأحداث -->
+        <div class="display-screen" id="display-screen">
+            <p class="system-msg">مرحباً بك أيها المحقق. اختر أحد المشتبه بهم من القائمة بالأسفل لبدء التحقيق.</p>
+        </div>
+
+        <!-- أزرار التحكم الرئيسية -->
+        <div class="menu-grid">
+            <button class="btn btn-investigate" onclick="investigateAhmed()">👤 التحقيق مع أحمد</button>
+            <button class="btn btn-investigate" onclick="investigateSarah()">👤 التحقيق مع سارة</button>
+            <button class="btn btn-investigate" onclick="investigateAli()">👤 التحقيق مع علي</button>
+            <button class="btn btn-view" onclick="showClues()">📋 عرض الأدلة</button>
+            <button class="btn btn-guess" onclick="showGuessMenu()">🚨 تخمين المجرم</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
